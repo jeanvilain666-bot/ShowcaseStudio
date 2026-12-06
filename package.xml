@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>ShowcaseStudio</name>
+  <description>Native assembly animation, 3D-tracked callout annotation, and direct MP4/GIF showcase video recorder workbench for FreeCAD.</description>
+  <version>1.0.0</version>
+  <date>2026-12-05</date>
+  <maintainer email="dev@showcasestudio.local">ShowcaseStudio Contributors</maintainer>
+  <license file="LICENSE">LGPL-2.1-or-later</license>
+  <icon>resources/icons/showcase_workbench.svg</icon>
+  <content>
+    <workbench>
+      <classname>ShowcaseStudioWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <tag>video</tag>
+      <tag>animation</tag>
+      <tag>assembly</tag>
+      <tag>presentation</tag>
+      <tag>callout</tag>
+    </workbench>
+  </content>
+</package>
